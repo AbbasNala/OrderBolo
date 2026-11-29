@@ -1,0 +1,10 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://localhost:20128",
+    "ANTHROPIC_AUTH_TOKEN": "sk-2e26a7203f641d9b-dfd0ed-2b4e92a5",
+    "ANTHROPIC_MODEL": "OmniRoute",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "OmniRoute",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "OmniRoute",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "OmniRoute"
+  }
+}
